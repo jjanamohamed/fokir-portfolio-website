@@ -24,7 +24,7 @@ Fokir is a portfolio website template featuring a clean layout and multiple sect
 ## Project Structure
 
 ```text
-Fokir/
+fokir-portfolio-website/
 ├── css/
 │   ├── style.css
 │   ├── home-content.css
